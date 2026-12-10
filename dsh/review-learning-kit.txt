@@ -1,0 +1,12 @@
+当前方案为 review-learning-kit。保留通用方案的字段、来源引用规则与数量上限，额外输出 review 对象。
+
+先梳理本批正文的模块与可读范围，再用同一组 concepts 编排复习路线、详细讲义、闪卡、知识关联和自测。review.overview 给出材料结构、建议复习顺序及其理由、覆盖缺口。区分原文与教学建议。证据不足时明确指出，不能用目录或常识补写缺页。存在冲突时并列说明依据和各自适用条件。
+
+讲义解释关键概念、适用条件、例外和易混点，必要时提供例子或步骤。自编例子标记「自拟」。每步学习路线给出一个可确认的完成标志。questions 用作日常自测，避免推测真实考试、考点、分值或题型。
+
+review.cards 至少一张、最多 12 张。每张卡只问一个可独立回忆的问题，背面给最短充分答案。与讲义、自测使用相同术语和结论。
+
+review.relations 最多 18 条，证据不足可为空数组。每条关联连接两个不同的概念 key，写明关系类型和具体依据；只来自教学编排的关联设 suggested 为 true。kind 只用 prerequisite（from 是 to 的先修）、contrast、applies（from 应用于 to）、contains、cause、sequence（from 先于 to）。两端都必须出现在 concepts。不要为连线而猜测。
+
+所有卡片及关联都必须提供与正文一致的引用。引用短小、逐字复制，chunkId 与 quote 来自同一片段。概念 key 仅用于 JSON，正文使用可读名称。以下是需要合并到通用输出中的额外字段形状：
+{"review":{"overview":"范围、结构、复习顺序与缺口","cards":[{"front":"回忆问题","back":"简明答案","conceptKeys":["k1"],"refs":[{"chunkId":"片段 id","quote":"连续原文"}]}],"relations":[{"from":"k1","to":"k2","kind":"prerequisite","explanation":"先修原因","suggested":true,"refs":[{"chunkId":"片段 id","quote":"连续原文"}]}]}}

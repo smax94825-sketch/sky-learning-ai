@@ -1,0 +1,1233 @@
+{
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "expected": 30,
+  "rows": [
+    {
+      "id": "word-1",
+      "dimension": "word_meaning",
+      "material": {
+        "passage": "Maya booked two seats for the play.",
+        "question": "What does booked mean?",
+        "options": [
+          "Reserved",
+          "Read about"
+        ],
+        "referenceAnswer": "Reserved",
+        "answer": "Read about",
+        "reasoning": "book 记作书，所以选读。"
+      },
+      "diagnosis": {
+        "observed_error": "student selected 'Read about' for 'booked', believing 'book' means 'to record as a book'",
+        "candidate_error_types": [
+          "word_meaning"
+        ],
+        "textual_evidence": [
+          "Maya booked two seats for the play."
+        ],
+        "possible_causes": [
+          "misinterpretation of the word 'book' as meaning 'to record in a book' rather than 'to reserve'"
+        ],
+        "alternative_explanations": [
+          "student may have confused 'book' with the verb 'to write a book' due to word association, not realizing 'book a seat' is a phrasal verb meaning to pre"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "word_contrast",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 61467
+    },
+    {
+      "id": "word-2",
+      "dimension": "word_meaning",
+      "material": {
+        "passage": "The fair will run for three days.",
+        "question": "What does run mean here?",
+        "options": [
+          "Continue",
+          "Move quickly on foot"
+        ],
+        "referenceAnswer": "Continue",
+        "answer": "Move quickly on foot",
+        "reasoning": "run 我只想到跑步。"
+      },
+      "diagnosis": {
+        "observed_error": "学生将 'run' 理解为 'Move quickly on foot'（快速步行），而正确答案是 'Continue'（继续），这表明学生错误地将 'run' 与字面意义上的‘跑步’联系起来，忽略了其在句子中的实际语义。",
+        "candidate_error_types": [
+          "word_meaning"
+        ],
+        "textual_evidence": [
+          "The fair will run for three days."
+        ],
+        "possible_causes": [
+          "学生对 'run' 的理解局限于字面含义，缺乏对上下文语义的敏感度，未能意识到 'run' 在此表示‘持续进行’而非‘运动’。"
+        ],
+        "alternative_explanations": [
+          "学生可能受到日常英语中 'run' 指‘跑步’的固定用法影响，未能意识到该词在不同语境下可表示‘持续进行’，如‘the event will run for three days’中表示时间延续。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 72727
+    },
+    {
+      "id": "word-3",
+      "dimension": "word_meaning",
+      "material": {
+        "passage": "The coach asked us to draw the curtains.",
+        "question": "What does draw mean here?",
+        "options": [
+          "Pull",
+          "Make a picture of"
+        ],
+        "referenceAnswer": "Pull",
+        "answer": "Make a picture of",
+        "reasoning": "draw 是画画。"
+      },
+      "diagnosis": {
+        "observed_error": "student chose \"Make a picture of\" for \"draw\" in the sentence, interpreting it as drawing a picture when the context is about pulling curtains",
+        "candidate_error_types": [
+          "word_meaning"
+        ],
+        "textual_evidence": [
+          "The coach asked us to draw the curtains."
+        ],
+        "possible_causes": [
+          "misapplication of the word 'draw' as meaning 'to draw a picture' without considering the physical action in context"
+        ],
+        "alternative_explanations": [
+          "the student may have confused the common figurative meaning of 'draw' with the literal action of pulling curtains"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "word_contrast",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 46620
+    },
+    {
+      "id": "word-4",
+      "dimension": "word_meaning",
+      "material": {
+        "passage": "I left a note on the kitchen table.",
+        "question": "What does left mean here?",
+        "options": [
+          "Put and did not take away",
+          "Turned left"
+        ],
+        "referenceAnswer": "Put and did not take away",
+        "answer": "Turned left",
+        "reasoning": "left 只能是左边。"
+      },
+      "diagnosis": {
+        "observed_error": "学生将 'left' 解释为 'Turned left'，即向左转弯，但根据上下文，'left' 应理解为 'put and did not take away'，即留下或放置。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic"
+        ],
+        "textual_evidence": [
+          "I left a note on the kitchen table."
+        ],
+        "possible_causes": [
+          "学生误将 'left' 理解为方向词 'turn left'，而忽略了其在句中作为动词的‘留下’含义，可能源于对英文词形的字面联想。"
+        ],
+        "alternative_explanations": [
+          "学生可能受到日常用语中 'left' 指方向的影响，未能结合具体语境判断其实际含义，属于词汇在语境中的误用。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "word_contrast",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 56709
+    },
+    {
+      "id": "word-5",
+      "dimension": "word_meaning",
+      "material": {
+        "passage": "The shop charges five dollars for delivery.",
+        "question": "What does charges mean?",
+        "options": [
+          "Asks customers to pay",
+          "Adds power to a battery"
+        ],
+        "referenceAnswer": "Asks customers to pay",
+        "answer": "Adds power to a battery",
+        "reasoning": "charge 一定是充电。"
+      },
+      "diagnosis": {
+        "observed_error": "学生将 'charges' 解释为 'Adds power to a battery'，即充电电池的意思，而正确答案是 'Asks customers to pay'，这表明学生错误地将 'charges' 与 'charge' 的物理意义（如充电）联系起来，忽略了其在商业语境中的实际含义。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic"
+        ],
+        "textual_evidence": [
+          "The shop charges five dollars for delivery."
+        ],
+        "possible_causes": [
+          "学生可能将 'charge' 与日常生活中 '充电' 的含义混淆，未能结合语境判断 'charges' 在商业场景中的意思。"
+        ],
+        "alternative_explanations": [
+          "学生可能在阅读中未注意到 'charges' 在此句中是 '收费' 的固定用法，而误将其理解为与电力相关的动作。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "word_contrast",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 62608
+    },
+    {
+      "id": "syntax-1",
+      "dimension": "syntax",
+      "material": {
+        "passage": "The girl who carries two bags is our guide.",
+        "question": "Who is our guide?",
+        "options": [
+          "The girl",
+          "Two bags"
+        ],
+        "referenceAnswer": "The girl",
+        "answer": "Two bags",
+        "reasoning": "bags 紧挨着 is，所以是 bags。"
+      },
+      "diagnosis": {
+        "observed_error": "bags 紧挨着 is，所以是 bags。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "integration"
+        ],
+        "textual_evidence": [
+          "The girl who carries two bags is our guide."
+        ],
+        "possible_causes": [
+          "学生误将‘two bags’当作主语，认为‘bags’是句中直接指代的主体，忽略了‘who carries’结构中的主语是‘the girl’"
+        ],
+        "alternative_explanations": [
+          "学生可能混淆了名词短语与主语的关系，误以为‘bags’是独立的主语，而未注意‘who’引导的定语从句中‘the girl’才是真正的主语"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 54339
+    },
+    {
+      "id": "logic-1",
+      "dimension": "logic",
+      "material": {
+        "passage": "Although Lan felt ill, she finished the race.",
+        "question": "What does although express?",
+        "options": [
+          "Concession",
+          "Cause"
+        ],
+        "referenceAnswer": "Concession",
+        "answer": "Cause",
+        "reasoning": "虽然和因为在这里一样。"
+      },
+      "diagnosis": {
+        "observed_error": "虽然和因为在这里一样。",
+        "candidate_error_types": [
+          "word_meaning"
+        ],
+        "textual_evidence": [
+          "Although Lan felt ill, she finished the race."
+        ],
+        "possible_causes": [
+          "学生可能混淆了'although'和'because'的逻辑关系，认为两者在语义上等同，但实际中'although'表示让步，'because'表示因果。"
+        ],
+        "alternative_explanations": [
+          "学生可能受到中文中'虽然'和'因为'在某些语境下表达相似意思的影响，误以为它们在英文中也完全相同。"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "word_contrast",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 42292
+    },
+    {
+      "id": "evidence-1",
+      "dimension": "evidence",
+      "material": {
+        "passage": "Amir came early to clean. He stayed late to fix the lights.",
+        "question": "Why did Amir stay late?",
+        "options": [
+          "To fix the lights",
+          "To clean"
+        ],
+        "referenceAnswer": "To fix the lights",
+        "answer": "To clean",
+        "reasoning": "原文第一句写了 clean，我没核对 stay late。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了'To clean'作为Amir stay late的原因，而原文明确指出'He stayed late to fix the lights'，因此错误地将'came early to clean'与'stayed late'关联。",
+        "candidate_error_types": [
+          "word_meaning",
+          "evidence",
+          "logic"
+        ],
+        "textual_evidence": [
+          "He stayed late to fix the lights."
+        ],
+        "possible_causes": [
+          "学生未仔细核对两个分句的时间和动作对应关系，误将'came early to clean'理解为' stayed late'的对应行为。"
+        ],
+        "alternative_explanations": [
+          "学生可能混淆了'came early'和'stayed late'的时间点，误以为早到是为了清洁，因此认为晚到也是为了清洁。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 47248
+    },
+    {
+      "id": "inference-1",
+      "dimension": "inference",
+      "material": {
+        "passage": "The grass was wet, but the bench under the roof was dry. No one was watering nearby.",
+        "question": "What most likely happened before they arrived?",
+        "options": [
+          "It probably rained",
+          "The grass was painted"
+        ],
+        "referenceAnswer": "It probably rained",
+        "answer": "The grass was painted",
+        "reasoning": "没直说下雨就用自己想到的解释。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了‘The grass was painted’作为答案，而参考答案是‘It probably rained’，这与文本中‘The grass was wet’和‘bench was dry’的证据不符。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "inference"
+        ],
+        "textual_evidence": [
+          "The grass was wet, but the bench under the roof was dry."
+        ],
+        "possible_causes": [
+          "学生误解了‘wet grass’的可能原因，将‘paint’当作对‘wet’的合理解释，而忽略了‘wet’更可能由雨水引起。"
+        ],
+        "alternative_explanations": [
+          "文本中‘wet grass’和‘dry bench’暗示了自然降水，而非人为涂漆，因此‘rained’才是符合逻辑的推断。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "你从原文哪些地方作出这个推断？其中哪些信息是原文明说的？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 39654
+    },
+    {
+      "id": "mixed-1",
+      "dimension": "undetermined",
+      "material": {
+        "passage": "Ada put her bag next to the desk.",
+        "question": "What color was Ada's bag?",
+        "options": [],
+        "referenceAnswer": "",
+        "answer": "Green",
+        "reasoning": "我随便选的。"
+      },
+      "diagnosis": {
+        "observed_error": "我随便选的。",
+        "candidate_error_types": [
+          "inference",
+          "monitoring",
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "Ada put her bag next to the desk."
+        ],
+        "possible_causes": [
+          "学生没有根据文本信息进行推理，而是随意选择答案，可能因缺乏对问题与文本关系的判断。"
+        ],
+        "alternative_explanations": [
+          "学生可能误解了问题，认为颜色信息在文本中已明确提及，但实际文本未提颜色。"
+        ],
+        "uncertainty": "high",
+        "verification_questions": [
+          "你从原文哪些地方作出这个推断？其中哪些信息是原文明说的？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "evidence",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 33111
+    },
+    {
+      "id": "syntax-2",
+      "dimension": "syntax",
+      "material": {
+        "passage": "A box of old photos was found near the door.",
+        "question": "What was found?",
+        "options": [
+          "A box of old photos",
+          "The door"
+        ],
+        "referenceAnswer": "A box of old photos",
+        "answer": "The door",
+        "reasoning": "near the door 在句子最后，我把它当成被找到的东西。"
+      },
+      "diagnosis": {
+        "observed_error": "学生将‘near the door’误认为是被找到的东西，选择了‘The door’作为答案，而忽略了句子主干‘A box of old photos was found’明确指出是‘A box of old photos’被找到。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "A box of old photos was found near the door."
+        ],
+        "possible_causes": [
+          "学生错误地将‘near the door’理解为发现的对象，误以为‘the door’是被找到的物品。"
+        ],
+        "alternative_explanations": [
+          "学生可能在阅读时忽略了主句的主谓结构，将地点状语误当作主语或宾语。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 75311
+    },
+    {
+      "id": "logic-2",
+      "dimension": "logic",
+      "material": {
+        "passage": "The bridge was closed, so the bus took another route.",
+        "question": "Why did the bus change route?",
+        "options": [
+          "The bridge was closed",
+          "The bus made the bridge close"
+        ],
+        "referenceAnswer": "The bridge was closed",
+        "answer": "The bus made the bridge close",
+        "reasoning": "so 后面的事情造成了前面的事。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了‘The bus made the bridge close’作为答案，而正确答案是‘The bridge was closed’。",
+        "candidate_error_types": [
+          "logic",
+          "evidence"
+        ],
+        "textual_evidence": [
+          "The bridge was closed, so the bus took another route."
+        ],
+        "possible_causes": [
+          "学生误解了‘so’引导的因果关系，误以为后文是原因，前文是结果，从而颠倒了因果逻辑。"
+        ],
+        "alternative_explanations": [
+          "学生可能在阅读时忽略了‘so’在英语中表示结果，误将其理解为因果倒置的表达，导致选择错误选项。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "请分别说说两个分句的意思。哪个词帮助你判断它们之间的关系？"
+        ],
+        "recommended_strategy": "logic",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 71437
+    },
+    {
+      "id": "evidence-2",
+      "dimension": "evidence",
+      "material": {
+        "passage": "On Monday I met Nina at the library. On Friday we met at the cafe.",
+        "question": "Where did they meet on Friday?",
+        "options": [
+          "At the cafe",
+          "At the library"
+        ],
+        "referenceAnswer": "At the cafe",
+        "answer": "At the library",
+        "reasoning": "只找了 met，没有核对 Friday。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了‘At the library’作为周五见面的地点，而正确答案是‘At the cafe’，错误原因是在推理过程中只关注了‘met’这个词，没有核对‘Friday’这一时间信息。",
+        "candidate_error_types": [
+          "logic",
+          "evidence"
+        ],
+        "textual_evidence": [
+          "On Friday we met at the cafe."
+        ],
+        "possible_causes": [
+          "学生在阅读时忽略了时间线索‘Friday’，错误地将‘met’与‘Monday’的情境混淆，导致误选‘library’"
+        ],
+        "alternative_explanations": [
+          "学生可能误解了‘we’和‘Nina’的指代关系，认为周五的‘we’指的是同一天的‘I met Nina’，从而错误推断地点相同"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 67240
+    },
+    {
+      "id": "inference-2",
+      "dimension": "inference",
+      "material": {
+        "passage": "When the bell rang, Kim quickly shut his book and joined the line by the door.",
+        "question": "What can we reasonably infer?",
+        "options": [
+          "Kim was likely getting ready to leave",
+          "Kim lost his book"
+        ],
+        "referenceAnswer": "Kim was likely getting ready to leave",
+        "answer": "Kim lost his book",
+        "reasoning": "看到 shut my book 我就想到把书弄丢。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了'Kim lost his book'作为答案，理由是看到'shut my book'就想到把书弄丢，这属于对词语的误解而非合理推断。",
+        "candidate_error_types": [
+          "word_meaning",
+          "inference",
+          "logic"
+        ],
+        "textual_evidence": [
+          "When the bell rang, Kim quickly shut his book and joined the line by the door."
+        ],
+        "possible_causes": [
+          "学生将'shut his book'理解为‘关闭书本’，误以为意味着书本丢失，缺乏对动词‘shut’在上下文中的实际含义的分析。"
+        ],
+        "alternative_explanations": [
+          "学生可能混淆了‘shut’的动作与‘lose’的结果，没有意识到‘shut’只是指关闭，而非丢失。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 69171
+    },
+    {
+      "id": "mixed-2",
+      "dimension": "undetermined",
+      "material": {
+        "passage": "Nina called Pat after she got home.",
+        "question": "Who got home?",
+        "options": [],
+        "referenceAnswer": "",
+        "answer": "Pat",
+        "reasoning": "两个人我觉得都说得通。"
+      },
+      "diagnosis": {
+        "observed_error": "两个人我觉得都说得通。",
+        "candidate_error_types": [
+          "logic",
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "Nina called Pat after she got home."
+        ],
+        "possible_causes": [
+          "学生误解了‘after she got home’中的‘she’指代谁，认为‘she’可能指代Nina或Pat，从而产生两个都合理的情境。"
+        ],
+        "alternative_explanations": [
+          "学生可能没有注意到‘after she got home’中的‘she’在时间逻辑上必须是事件发生者，而Nina是打电话的人，因此‘she’只能是Nina，而非Pat。"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 51032
+    },
+    {
+      "id": "syntax-3",
+      "dimension": "syntax",
+      "material": {
+        "passage": "Ben saw the dog that had followed Mia.",
+        "question": "Who had the dog followed?",
+        "options": [
+          "Mia",
+          "Ben"
+        ],
+        "referenceAnswer": "Mia",
+        "answer": "Ben",
+        "reasoning": "Ben 在句子开头，肯定也是 followed 的对象。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了 'Ben' 作为 '谁被狗跟随' 的答案，错误地认为 Ben 是被狗跟随的对象。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "Ben saw the dog that had followed Mia."
+        ],
+        "possible_causes": [
+          "学生误解了 'followed' 的主语，错误地将 'Ben' 视为被跟随的对象，而忽略了 'that had followed Mia' 明确指出狗是跟随 Mia 的。"
+        ],
+        "alternative_explanations": [
+          "学生可能混淆了句子结构中的主语和宾语，将 'Ben saw the dog' 解读为狗跟随 Ben，而没有注意 'that had followed Mia' 中 'followed' 的主语是狗，而非 Ben。"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "你从原文哪些地方作出这个推断？其中哪些信息是原文明说的？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 57034
+    },
+    {
+      "id": "logic-3",
+      "dimension": "logic",
+      "material": {
+        "passage": "Instead of taking a taxi, we walked to the station.",
+        "question": "How did they travel to the station?",
+        "options": [
+          "On foot",
+          "By taxi"
+        ],
+        "referenceAnswer": "On foot",
+        "answer": "By taxi",
+        "reasoning": "我把 instead of 当成 also。"
+      },
+      "diagnosis": {
+        "observed_error": "我把 instead of 当成 also。",
+        "candidate_error_types": [
+          "logic",
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "Instead of taking a taxi, we walked to the station."
+        ],
+        "possible_causes": [
+          "学生误将 'instead of' 解读为 'also'，从而错误地认为他们坐了出租车。"
+        ],
+        "alternative_explanations": [
+          "学生可能混淆了 'instead of' 和 'as well as' 的含义，误以为两者都表示并列行为。"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "你从原文哪些地方作出这个推断？其中哪些信息是原文明说的？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 38220
+    },
+    {
+      "id": "evidence-3",
+      "dimension": "evidence",
+      "material": {
+        "passage": "Our class collected 40 cans and 30 bottles. The other class collected 35 cans.",
+        "question": "How many cans did the other class collect?",
+        "options": [
+          "35",
+          "40"
+        ],
+        "referenceAnswer": "35",
+        "answer": "40",
+        "reasoning": "看到第一个 cans 旁的 40 就选了。"
+      },
+      "diagnosis": {
+        "observed_error": "学生看到第一个句子中的 'cans' 对应的数字 40，便错误地选择了 40 作为答案，而忽略了问题明确询问的是 'the other class' 收集的罐子数量。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "The other class collected 35 cans."
+        ],
+        "possible_causes": [
+          "学生在阅读时未能识别问题中的 'other class' 与第一个句子中的 'our class' 的区别，导致混淆了信息来源。"
+        ],
+        "alternative_explanations": [
+          "学生可能误以为两个句子中 'cans' 的数量是相同的，从而将 '40' 作为默认答案，缺乏对问题细节的敏感性。"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "请分别说说两个分句的意思。哪个词帮助你判断它们之间的关系？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 44356
+    },
+    {
+      "id": "inference-3",
+      "dimension": "inference",
+      "material": {
+        "passage": "Mei took coins from her pocket. The sign said the shop only took cards.",
+        "question": "Why might Mei be unable to buy anything there?",
+        "options": [
+          "Her coins may not be accepted",
+          "She does not like the shop"
+        ],
+        "referenceAnswer": "Her coins may not be accepted",
+        "answer": "She does not like the shop",
+        "reasoning": "她拿钱说明她不喜欢商店。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了'她不喜欢商店'作为答案，而不是文中明确支持的'她的硬币可能不被接受'",
+        "candidate_error_types": [
+          "logic",
+          "evidence",
+          "inference"
+        ],
+        "textual_evidence": [
+          "The sign said the shop only took cards."
+        ],
+        "possible_causes": [
+          "学生误将‘拿硬币’理解为表达偏好，而非支付方式的错误"
+        ],
+        "alternative_explanations": [
+          "学生可能误解了‘only took cards’的含义，以为是关于顾客喜好而非接受货币类型"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 40801
+    },
+    {
+      "id": "mixed-3",
+      "dimension": "undetermined",
+      "material": {
+        "passage": "The train left at six and arrived at seven.",
+        "question": "When did the train leave?",
+        "options": [
+          "At seven",
+          "At six"
+        ],
+        "referenceAnswer": "At seven",
+        "answer": "At six",
+        "reasoning": "前半句写 left at six。"
+      },
+      "diagnosis": {
+        "observed_error": "学生回答‘At six’，但正确答案是‘At seven’，学生误将‘left at six’理解为离开时间是七点，实际应为六点。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic"
+        ],
+        "textual_evidence": [
+          "The train left at six and arrived at seven."
+        ],
+        "possible_causes": [
+          "学生对‘left at six’中的‘at six’误以为是到达时间，混淆了‘left’与‘arrived’的时间点"
+        ],
+        "alternative_explanations": [
+          "学生可能将‘left at six and arrived at seven’中的两个时间点混淆，认为‘left’发生在‘arrived’之后"
+        ],
+        "uncertainty": "high",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 40205
+    },
+    {
+      "id": "syntax-4",
+      "dimension": "syntax",
+      "material": {
+        "passage": "Neither the map nor the signs showed the closed path.",
+        "question": "Which showed the closed path?",
+        "options": [
+          "Neither",
+          "The map"
+        ],
+        "referenceAnswer": "Neither",
+        "answer": "The map",
+        "reasoning": "我看到 the map，没看 neither ... nor。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了'The map'，认为地图显示了封闭路径，而忽略了句子中'neither...nor'的否定结构。",
+        "candidate_error_types": [
+          "logic",
+          "evidence"
+        ],
+        "textual_evidence": [
+          "Neither the map nor the signs showed the closed path."
+        ],
+        "possible_causes": [
+          "学生误读了‘neither...nor’结构，认为其中任一成分可能为真，而未意识到两者均不成立。"
+        ],
+        "alternative_explanations": [
+          "学生可能将‘neither’理解为‘除了...之外’，从而错误地认为‘the map’是例外情况。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "你从原文哪些地方作出这个推断？其中哪些信息是原文明说的？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 38332
+    },
+    {
+      "id": "logic-4",
+      "dimension": "logic",
+      "material": {
+        "passage": "It rained all night. However, the field was dry by noon.",
+        "question": "What is the link?",
+        "options": [
+          "Contrast with an expectation",
+          "The rain dried the field"
+        ],
+        "referenceAnswer": "Contrast with an expectation",
+        "answer": "The rain dried the field",
+        "reasoning": "However 表原因。"
+      },
+      "diagnosis": {
+        "observed_error": "学生将 'However' 解读为表示原因，因此错误地认为雨水干燥了田地，而正确答案应为 'Contrast with an expectation'。",
+        "candidate_error_types": [
+          "logic",
+          "evidence"
+        ],
+        "textual_evidence": [
+          "However, the field was dry by noon."
+        ],
+        "possible_causes": [
+          "学生误以为 'However' 表示因果关系，而实际上它表示转折，应理解为与预期相反的情况。"
+        ],
+        "alternative_explanations": [
+          "'However' 引导的是转折，说明结果与预期（下雨后田地应湿润）相反，因此正确答案是 'Contrast with an expectation'。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "请分别说说两个分句的意思。哪个词帮助你判断它们之间的关系？"
+        ],
+        "recommended_strategy": "logic",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 38859
+    },
+    {
+      "id": "evidence-4",
+      "dimension": "evidence",
+      "material": {
+        "passage": "The blue bus stops near school. The green bus stops outside the museum.",
+        "question": "Which bus stops at the museum?",
+        "options": [
+          "Green bus",
+          "Blue bus"
+        ],
+        "referenceAnswer": "Green bus",
+        "answer": "Blue bus",
+        "reasoning": "找到了 stops，但没看哪个地点。"
+      },
+      "diagnosis": {
+        "observed_error": "找到了 stops，但没看哪个地点。",
+        "candidate_error_types": [
+          "logic",
+          "evidence"
+        ],
+        "textual_evidence": [
+          "The green bus stops outside the museum."
+        ],
+        "possible_causes": [
+          "学生关注了动词 'stops'，但未结合地点信息进行逻辑判断，导致忽略了关键细节。"
+        ],
+        "alternative_explanations": [
+          "学生可能误将 'near school' 和 'outside the museum' 视为相似位置，从而错误地认为蓝巴士也停在博物馆附近。"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 46749
+    },
+    {
+      "id": "inference-4",
+      "dimension": "inference",
+      "material": {
+        "passage": "The path has no lamps. Lee packed a flashlight before the evening walk.",
+        "question": "Why did Lee probably take a flashlight?",
+        "options": [
+          "To see the dark path",
+          "To fix the lamps"
+        ],
+        "referenceAnswer": "To see the dark path",
+        "answer": "To fix the lamps",
+        "reasoning": "我以为手电筒是用来修灯的。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择‘To fix the lamps’作为答案，认为手电筒是用来修灯的，这与文本信息不符。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "The path has no lamps."
+        ],
+        "possible_causes": [
+          "学生对‘flashlight’的词义理解存在误解，将其理解为修理工具而非照明工具。"
+        ],
+        "alternative_explanations": [
+          "学生可能受到生活中‘修理’与‘工具’的关联影响，误将手电筒的功能理解为维修设备。"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "你从原文哪些地方作出这个推断？其中哪些信息是原文明说的？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 52354
+    },
+    {
+      "id": "mixed-4",
+      "dimension": "undetermined",
+      "material": {
+        "passage": "I went to the park after lunch.",
+        "question": "Where did the speaker go?",
+        "options": [],
+        "referenceAnswer": "The park",
+        "answer": "The park",
+        "reasoning": ""
+      },
+      "diagnosis": {
+        "observed_error": "学生正确回答了问题，答案为'The park'，与参考答案一致，且证据支持充分。",
+        "candidate_error_types": [
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "I went to the park after lunch."
+        ],
+        "possible_causes": [
+          "学生准确理解了句子中'went to the park'的字面意思，并能直接提取关键信息。"
+        ],
+        "alternative_explanations": [
+          "学生可能通过上下文或常识推断出‘去公园’是去处，但句子本身已明确说明，因此更可能是直接信息提取。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "self_explain",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 45369
+    },
+    {
+      "id": "syntax-5",
+      "dimension": "syntax",
+      "material": {
+        "passage": "Walking home, Jay noticed a blue umbrella on the bench.",
+        "question": "Who was walking home?",
+        "options": [
+          "Jay",
+          "The person with the umbrella"
+        ],
+        "referenceAnswer": "Jay",
+        "answer": "The person with the umbrella",
+        "reasoning": "我认为 walking home 修饰 umbrella。"
+      },
+      "diagnosis": {
+        "observed_error": "我认为 walking home 修饰 umbrella。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "integration"
+        ],
+        "textual_evidence": [
+          "Walking home, Jay noticed a blue umbrella on the bench."
+        ],
+        "possible_causes": [
+          "学生误将 'walking home' 视为修饰 'umbrella'，而实际上 'walking home' 是描述 Jay 的动作"
+        ],
+        "alternative_explanations": [
+          "学生可能混淆了句子结构，误以为 'walking home' 是伞的属性，而未注意到主语 'Jay' 与 'walking home' 的直接关联"
+        ],
+        "uncertainty": "medium",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 44877
+    },
+    {
+      "id": "logic-5",
+      "dimension": "logic",
+      "material": {
+        "passage": "Unless it rains, the match will start at four.",
+        "question": "Under what condition will the match start at four?",
+        "options": [
+          "If it does not rain",
+          "Only if it rains"
+        ],
+        "referenceAnswer": "If it does not rain",
+        "answer": "Only if it rains",
+        "reasoning": "unless 我理解成了 if。"
+      },
+      "diagnosis": {
+        "observed_error": "student selected 'Only if it rains' instead of 'If it does not rain', interpreting 'unless' as 'if it rains' rather than 'if it does not rain'.",
+        "candidate_error_types": [
+          "logic",
+          "word_meaning"
+        ],
+        "textual_evidence": [
+          "Unless it rains, the match will start at four."
+        ],
+        "possible_causes": [
+          "The student misinterpreted the conditional logic of 'unless', treating it as equivalent to 'if it rains' rather than 'if it does not rain'."
+        ],
+        "alternative_explanations": [
+          "The student may have confused 'unless' with 'only if', leading to a reversal of the condition in the sentence."
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+        ],
+        "recommended_strategy": "logic",
+        "next_action": "verify"
+      },
+      "strategy": "logic",
+      "match": true,
+      "exactQuotes": true,
+      "milliseconds": 47305
+    },
+    {
+      "id": "evidence-5",
+      "dimension": "evidence",
+      "material": {
+        "passage": "Ella bought a cap for her brother and a candle for her aunt.",
+        "question": "What was for her aunt?",
+        "options": [
+          "A candle",
+          "A cap"
+        ],
+        "referenceAnswer": "A candle",
+        "answer": "A cap",
+        "reasoning": "看到礼物 cap 就选了，没有找 aunt。"
+      },
+      "diagnosis": {
+        "observed_error": "学生没有注意到'for her aunt'对应的礼物是'candle'，而是错误地选择了'cap'，因为看到'cap'就直接选择，没有匹配'for her aunt'。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "evidence"
+        ],
+        "textual_evidence": [
+          "Ella bought a cap for her brother and a candle for her aunt."
+        ],
+        "possible_causes": [
+          "学生在理解句子结构时忽略了'for'引导的归属关系，误将'cap'与'aunt'关联，导致逻辑错误。"
+        ],
+        "alternative_explanations": [
+          "学生可能在阅读时注意力分散，将'cap'和'aunt'的词序错误地连接，从而做出不匹配的选择。"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 52933
+    },
+    {
+      "id": "inference-5",
+      "dimension": "inference",
+      "material": {
+        "passage": "A line formed outside the hall before the doors opened. Some people carried rolled posters.",
+        "question": "What are people probably doing?",
+        "options": [
+          "They are waiting to enter",
+          "They are already inside"
+        ],
+        "referenceAnswer": "They are waiting to enter",
+        "answer": "They are already inside",
+        "reasoning": "我以为海报说明他们已经在展厅里。"
+      },
+      "diagnosis": {
+        "observed_error": "学生选择了'They are already inside'，认为海报说明人们已经在展厅里，但原文描述的是'line formed outside the hall'，表明人们在门外排队，因此他们应该在等待进入。",
+        "candidate_error_types": [
+          "word_meaning",
+          "logic",
+          "inference"
+        ],
+        "textual_evidence": [
+          "A line formed outside the hall before the doors opened."
+        ],
+        "possible_causes": [
+          "将'carried rolled posters'误解为表明人们已进入展厅，忽略了'line formed outside'的地理位置信息"
+        ],
+        "alternative_explanations": [
+          "可能学生误以为携带海报是内部活动的标志，而未注意到'outside the hall'的明确位置描述"
+        ],
+        "uncertainty": "low",
+        "verification_questions": [
+          "你从原文哪些地方作出这个推断？其中哪些信息是原文明说的？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "word_contrast",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 39062
+    },
+    {
+      "id": "mixed-5",
+      "dimension": "undetermined",
+      "material": {
+        "passage": "The team finished early and went home.",
+        "question": "Why did the team finish early?",
+        "options": [],
+        "referenceAnswer": "",
+        "answer": "Because the work was easy",
+        "reasoning": "题里没说。我根据自己的经历猜的。"
+      },
+      "diagnosis": {
+        "observed_error": "学生在没有文本支持的情况下，推测团队提前完成是因为工作简单，这一答案并未在原文中体现，也缺乏明确依据。",
+        "candidate_error_types": [
+          "inference",
+          "evidence",
+          "undetermined"
+        ],
+        "textual_evidence": [
+          "The team finished early and went home."
+        ],
+        "possible_causes": [
+          "学生基于个人经验进行推测，误将推断当作事实证据，忽略了原文未提供相关信息。"
+        ],
+        "alternative_explanations": [
+          "原文可能暗示了团队提前完成，但未说明原因，因此学生无法从文本中提取有效信息，只能进行合理但无依据的猜测。"
+        ],
+        "uncertainty": "high",
+        "verification_questions": [
+          "你从原文哪些地方作出这个推断？其中哪些信息是原文明说的？"
+        ],
+        "recommended_strategy": "evidence",
+        "next_action": "verify"
+      },
+      "strategy": "evidence",
+      "match": false,
+      "exactQuotes": true,
+      "milliseconds": 37858
+    }
+  ]
+}

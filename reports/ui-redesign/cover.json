@@ -1,0 +1,58 @@
+{
+  "browser": "158.0.4370.61",
+  "observations": [
+    {
+      "language": "en",
+      "viewport": "1440 × 810",
+      "result": "passed"
+    },
+    {
+      "language": "en",
+      "viewport": "390 × 844",
+      "result": "passed"
+    },
+    {
+      "language": "en",
+      "viewport": "320 × 740",
+      "result": "passed"
+    },
+    {
+      "language": "en",
+      "viewport": "430 × 932",
+      "result": "passed"
+    },
+    {
+      "language": "zh",
+      "viewport": "1440 × 810",
+      "result": "passed"
+    },
+    {
+      "language": "zh",
+      "viewport": "390 × 844",
+      "result": "passed"
+    },
+    {
+      "language": "zh",
+      "viewport": "320 × 740",
+      "result": "passed"
+    },
+    {
+      "language": "zh",
+      "viewport": "430 × 932",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "Cover image and heading language",
+    "No horizontal overflow",
+    "Mobile headline line breaks and full-width art",
+    "Paired mobile actions meet the 44px target",
+    "Keyboard focus and Learn link",
+    "Start Learning",
+    "Learn More",
+    "Cover language switch",
+    "Explore anchor",
+    "Progress link"
+  ]
+}

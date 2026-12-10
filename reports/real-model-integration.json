@@ -1,0 +1,739 @@
+{
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "engine": "llama.cpp b8648 CPU",
+  "synthetic": true,
+  "runs": [
+    {
+      "id": "logic",
+      "input": {
+        "passage": "Although Tom was tired, he continued studying.",
+        "question": "What is the relationship between the two ideas?",
+        "options": [
+          "Cause",
+          "Concession",
+          "Sequence"
+        ],
+        "referenceAnswer": "Concession",
+        "answer": "Cause",
+        "reasoning": "因为 Tom 很累，所以他继续学习。"
+      },
+      "expectedCategory": "logic",
+      "stages": [
+        {
+          "stage": "diagnosis",
+          "output": {
+            "id": "ada03a56-2fd1-44fd-92f0-cd2cfcf9443b",
+            "revision": 0,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "Although Tom was tired, he continued studying.",
+              "question": "What is the relationship between the two ideas?",
+              "options": [
+                "Cause",
+                "Concession",
+                "Sequence"
+              ],
+              "referenceAnswer": "Concession",
+              "answer": "Cause",
+              "reasoning": "因为 Tom 很累，所以他继续学习。"
+            },
+            "diagnosis": {
+              "observed_error": "学生将‘Although Tom was tired’（尽管汤姆很累）解读为因果关系，认为‘很累’导致‘继续学习’，而实际上‘Although’表示让步，应理解为‘尽管很累，仍继续学习’，属于让步关系，应选‘Concession’。",
+              "candidate_error_types": [
+                "logic",
+                "word_meaning"
+              ],
+              "textual_evidence": [
+                "Although Tom was tired, he continued studying."
+              ],
+              "possible_causes": [
+                "学生对‘although’的语义功能理解不足，误将其视为因果关系而非让步关系。"
+              ],
+              "alternative_explanations": [
+                "学生可能混淆了‘cause’与‘concession’在语境中的不同逻辑功能，未注意到‘although’在英文中常用于表达让步而非因果。"
+              ],
+              "uncertainty": "low",
+              "verification_questions": [
+                "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+              ],
+              "recommended_strategy": "word_contrast",
+              "next_action": "verify"
+            },
+            "strategy": "logic",
+            "attempts": [],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:36:25.493Z"
+          },
+          "milliseconds": 21198
+        },
+        {
+          "stage": "verification-and-lesson",
+          "output": {
+            "id": "ada03a56-2fd1-44fd-92f0-cd2cfcf9443b",
+            "revision": 1,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "Although Tom was tired, he continued studying.",
+              "question": "What is the relationship between the two ideas?",
+              "options": [
+                "Cause",
+                "Concession",
+                "Sequence"
+              ],
+              "referenceAnswer": "Concession",
+              "answer": "Cause",
+              "reasoning": "因为 Tom 很累，所以他继续学习。"
+            },
+            "diagnosis": {
+              "observed_error": "学生将‘Although Tom was tired’（尽管汤姆很累）解读为因果关系，认为‘很累’导致‘继续学习’，而实际上‘Although’表示让步，应理解为‘尽管很累，仍继续学习’，属于让步关系，应选‘Concession’。",
+              "candidate_error_types": [
+                "logic",
+                "word_meaning"
+              ],
+              "textual_evidence": [
+                "Although Tom was tired, he continued studying."
+              ],
+              "possible_causes": [
+                "学生对‘although’的语义功能理解不足，误将其视为因果关系而非让步关系。"
+              ],
+              "alternative_explanations": [
+                "学生可能混淆了‘cause’与‘concession’在语境中的不同逻辑功能，未注意到‘although’在英文中常用于表达让步而非因果。"
+              ],
+              "uncertainty": "low",
+              "verification_questions": [
+                "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+              ],
+              "recommended_strategy": "word_contrast",
+              "next_action": "verify"
+            },
+            "strategy": "logic",
+            "attempts": [],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:37:07.990Z",
+            "lesson": {
+              "verification": {
+                "status": "supported",
+                "quote": "我先把 although 当成 because，所以误以为 tired 是原因。",
+                "note": "学生的回答明确表明其将‘although’误判为‘because’，从而导致错误地认为‘tired’是‘continued studying’的原因。这与‘possible_cause’中‘学生对‘although’的语义功能理解不足，误将其视为因果关系’完全一致，说明其错误源于对‘although’的语义功能误解，因此该解释被证实。"
+              },
+              "title": "虽然……但……关系的辨析",
+              "components": [
+                {
+                  "type": "EvidenceHighlight",
+                  "title": "关键句原文",
+                  "quote": "Although Tom was tired, he continued studying.",
+                  "note": "该句中的‘Although’是让步关系标志，表示‘尽管……但……’，而非因果。"
+                },
+                {
+                  "type": "LogicGraph",
+                  "title": "让步关系逻辑结构",
+                  "left": "Tom was tired",
+                  "relation": "尽管",
+                  "right": "he continued studying",
+                  "note": "‘Although’连接两个分句，表示让步而非因果，即‘尽管很累，仍继续学习’。"
+                }
+              ],
+              "principle": "在英语中，‘although’表示让步，而非因果；当出现‘although’时，应判断前句为条件或状态，后句为结果，但二者是‘尽管……仍……’的关系，而非‘因为……所以……’的因果逻辑。",
+              "selfExplanation": "为什么你认为‘although’是让步而不是因果？你能用例子说明‘although’和‘because’在句子中的区别吗？"
+            },
+            "verificationResponse": "我先把 although 当成 because，所以误以为 tired 是原因。"
+          },
+          "milliseconds": 42437
+        },
+        {
+          "stage": "transfer",
+          "output": {
+            "id": "ada03a56-2fd1-44fd-92f0-cd2cfcf9443b",
+            "revision": 2,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "Although Tom was tired, he continued studying.",
+              "question": "What is the relationship between the two ideas?",
+              "options": [
+                "Cause",
+                "Concession",
+                "Sequence"
+              ],
+              "referenceAnswer": "Concession",
+              "answer": "Cause",
+              "reasoning": "因为 Tom 很累，所以他继续学习。"
+            },
+            "diagnosis": {
+              "observed_error": "学生将‘Although Tom was tired’（尽管汤姆很累）解读为因果关系，认为‘很累’导致‘继续学习’，而实际上‘Although’表示让步，应理解为‘尽管很累，仍继续学习’，属于让步关系，应选‘Concession’。",
+              "candidate_error_types": [
+                "logic",
+                "word_meaning"
+              ],
+              "textual_evidence": [
+                "Although Tom was tired, he continued studying."
+              ],
+              "possible_causes": [
+                "学生对‘although’的语义功能理解不足，误将其视为因果关系而非让步关系。"
+              ],
+              "alternative_explanations": [
+                "学生可能混淆了‘cause’与‘concession’在语境中的不同逻辑功能，未注意到‘although’在英文中常用于表达让步而非因果。"
+              ],
+              "uncertainty": "low",
+              "verification_questions": [
+                "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+              ],
+              "recommended_strategy": "word_contrast",
+              "next_action": "verify"
+            },
+            "strategy": "logic",
+            "attempts": [
+              {
+                "level": 1,
+                "hintsUsed": 0,
+                "exercise": {
+                  "passage": "Although Sarah had forgotten her homework, she still went to school.",
+                  "question": "What does 'although' show in this sentence?",
+                  "options": [
+                    "It shows a cause and effect relationship.",
+                    "It shows a contrast between two ideas.",
+                    "It shows that one thing happens after another.",
+                    "It shows a condition that leads to a result."
+                  ],
+                  "objective": "Understand that 'although' expresses contrast, not causation, in English sentences.",
+                  "hints": []
+                }
+              }
+            ],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:37:25.050Z",
+            "lesson": {
+              "verification": {
+                "status": "supported",
+                "quote": "我先把 although 当成 because，所以误以为 tired 是原因。",
+                "note": "学生的回答明确表明其将‘although’误判为‘because’，从而导致错误地认为‘tired’是‘continued studying’的原因。这与‘possible_cause’中‘学生对‘although’的语义功能理解不足，误将其视为因果关系’完全一致，说明其错误源于对‘although’的语义功能误解，因此该解释被证实。"
+              },
+              "title": "虽然……但……关系的辨析",
+              "components": [
+                {
+                  "type": "EvidenceHighlight",
+                  "title": "关键句原文",
+                  "quote": "Although Tom was tired, he continued studying.",
+                  "note": "该句中的‘Although’是让步关系标志，表示‘尽管……但……’，而非因果。"
+                },
+                {
+                  "type": "LogicGraph",
+                  "title": "让步关系逻辑结构",
+                  "left": "Tom was tired",
+                  "relation": "尽管",
+                  "right": "he continued studying",
+                  "note": "‘Although’连接两个分句，表示让步而非因果，即‘尽管很累，仍继续学习’。"
+                }
+              ],
+              "principle": "在英语中，‘although’表示让步，而非因果；当出现‘although’时，应判断前句为条件或状态，后句为结果，但二者是‘尽管……仍……’的关系，而非‘因为……所以……’的因果逻辑。",
+              "selfExplanation": "为什么你认为‘although’是让步而不是因果？你能用例子说明‘although’和‘because’在句子中的区别吗？"
+            },
+            "verificationResponse": "我先把 although 当成 because，所以误以为 tired 是原因。"
+          },
+          "milliseconds": 17058
+        },
+        {
+          "stage": "feedback",
+          "error": "模型两次未返回有效的 JSON 对象，请重试。 / The model returned invalid JSON twice. Try again.",
+          "milliseconds": 13009
+        }
+      ],
+      "error": "模型两次未返回有效的 JSON 对象，请重试。 / The model returned invalid JSON twice. Try again."
+    },
+    {
+      "id": "word",
+      "input": {
+        "passage": "He booked a room near the station.",
+        "question": "What does booked mean here?",
+        "options": [
+          "Reserved",
+          "Read",
+          "Sold"
+        ],
+        "referenceAnswer": "Reserved",
+        "answer": "Read",
+        "reasoning": "book 是书，所以 booked 与读书有关。"
+      },
+      "expectedCategory": "word_meaning",
+      "stages": [
+        {
+          "stage": "diagnosis",
+          "output": {
+            "id": "674b3a55-4081-44a8-b079-17eeca371af3",
+            "revision": 0,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "He booked a room near the station.",
+              "question": "What does booked mean here?",
+              "options": [
+                "Reserved",
+                "Read",
+                "Sold"
+              ],
+              "referenceAnswer": "Reserved",
+              "answer": "Read",
+              "reasoning": "book 是书，所以 booked 与读书有关。"
+            },
+            "diagnosis": {
+              "observed_error": "学生将 'booked' 解释为与‘读书’有关，误认为 'book' 是‘书’，因此 'booked' 意为‘读’。",
+              "candidate_error_types": [
+                "word_meaning",
+                "logic"
+              ],
+              "textual_evidence": [
+                "He booked a room near the station."
+              ],
+              "possible_causes": [
+                "学生将 'book' 的字面意义（书）误用于 'book a room'，导致对词义的误解。"
+              ],
+              "alternative_explanations": [
+                "'book' 在英语中作为动词时，常表示‘预订’，如预订房间，而非‘读书’，学生可能混淆了词的语义场。"
+              ],
+              "uncertainty": "low",
+              "verification_questions": [
+                "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+              ],
+              "recommended_strategy": "word_contrast",
+              "next_action": "verify"
+            },
+            "strategy": "word_contrast",
+            "attempts": [],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:38:01.349Z"
+          },
+          "milliseconds": 23282
+        },
+        {
+          "stage": "verification-and-lesson",
+          "output": {
+            "id": "674b3a55-4081-44a8-b079-17eeca371af3",
+            "revision": 1,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "He booked a room near the station.",
+              "question": "What does booked mean here?",
+              "options": [
+                "Reserved",
+                "Read",
+                "Sold"
+              ],
+              "referenceAnswer": "Reserved",
+              "answer": "Read",
+              "reasoning": "book 是书，所以 booked 与读书有关。"
+            },
+            "diagnosis": {
+              "observed_error": "学生将 'booked' 解释为与‘读书’有关，误认为 'book' 是‘书’，因此 'booked' 意为‘读’。",
+              "candidate_error_types": [
+                "word_meaning",
+                "logic"
+              ],
+              "textual_evidence": [
+                "He booked a room near the station."
+              ],
+              "possible_causes": [
+                "学生将 'book' 的字面意义（书）误用于 'book a room'，导致对词义的误解。"
+              ],
+              "alternative_explanations": [
+                "'book' 在英语中作为动词时，常表示‘预订’，如预订房间，而非‘读书’，学生可能混淆了词的语义场。"
+              ],
+              "uncertainty": "low",
+              "verification_questions": [
+                "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+              ],
+              "recommended_strategy": "word_contrast",
+              "next_action": "verify"
+            },
+            "strategy": "word_contrast",
+            "attempts": [],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:38:59.938Z",
+            "lesson": {
+              "verification": {
+                "status": "supported",
+                "quote": "我先想到一本书，没有注意 booked 在主语后面，也忽略了 a room。",
+                "note": "学生提到‘想到一本书’，表明其将 'book' 字面理解为‘书’，并错误地关联到‘读书’。此回应确认了学生因忽视 'book a room' 的实际搭配而产生误解，符合‘将 'book' 的字面意义误用于 'book a room'’这一可能原因。"
+              },
+              "title": "词义误解的验证：'booked' 与‘读书’的混淆",
+              "components": [
+                {
+                  "type": "ComparisonCard",
+                  "title": "book 作为动词的两种用法",
+                  "items": [
+                    {
+                      "label": "book a room（预订房间）",
+                      "detail": "常见搭配，表示提前预定，如酒店房间。"
+                    },
+                    {
+                      "label": "read a book（读书）",
+                      "detail": "表示阅读书籍，'book' 作名词指‘书’。"
+                    }
+                  ]
+                },
+                {
+                  "type": "EvidenceHighlight",
+                  "title": "关键句证据",
+                  "quote": "He booked a room near the station.",
+                  "note": "该句明确显示 'booked' 用于‘预订房间’，而非‘读书’，为学生误解提供了直接语境依据。"
+                }
+              ],
+              "principle": "词义的确定需结合语境和搭配，不能仅凭字面意义推断。",
+              "selfExplanation": "为什么你认为 'booked' 意为‘读’？是否注意到 'a room' 这一搭配暗示了‘预订’的含义？"
+            },
+            "verificationResponse": "我先想到一本书，没有注意 booked 在主语后面，也忽略了 a room。"
+          },
+          "milliseconds": 58587
+        },
+        {
+          "stage": "transfer",
+          "output": {
+            "id": "674b3a55-4081-44a8-b079-17eeca371af3",
+            "revision": 2,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "He booked a room near the station.",
+              "question": "What does booked mean here?",
+              "options": [
+                "Reserved",
+                "Read",
+                "Sold"
+              ],
+              "referenceAnswer": "Reserved",
+              "answer": "Read",
+              "reasoning": "book 是书，所以 booked 与读书有关。"
+            },
+            "diagnosis": {
+              "observed_error": "学生将 'booked' 解释为与‘读书’有关，误认为 'book' 是‘书’，因此 'booked' 意为‘读’。",
+              "candidate_error_types": [
+                "word_meaning",
+                "logic"
+              ],
+              "textual_evidence": [
+                "He booked a room near the station."
+              ],
+              "possible_causes": [
+                "学生将 'book' 的字面意义（书）误用于 'book a room'，导致对词义的误解。"
+              ],
+              "alternative_explanations": [
+                "'book' 在英语中作为动词时，常表示‘预订’，如预订房间，而非‘读书’，学生可能混淆了词的语义场。"
+              ],
+              "uncertainty": "low",
+              "verification_questions": [
+                "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+              ],
+              "recommended_strategy": "word_contrast",
+              "next_action": "verify"
+            },
+            "strategy": "word_contrast",
+            "attempts": [
+              {
+                "level": 1,
+                "hintsUsed": 0,
+                "exercise": {
+                  "passage": "She ordered a pizza from the corner shop.",
+                  "question": "What does 'ordered' most likely mean in this sentence?",
+                  "options": [
+                    "bought",
+                    "asked for",
+                    "wrote a letter to",
+                    "called the shop to speak"
+                  ],
+                  "objective": "Understand word meaning in context, not just from literal definitions.",
+                  "hints": []
+                }
+              }
+            ],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:39:36.697Z",
+            "lesson": {
+              "verification": {
+                "status": "supported",
+                "quote": "我先想到一本书，没有注意 booked 在主语后面，也忽略了 a room。",
+                "note": "学生提到‘想到一本书’，表明其将 'book' 字面理解为‘书’，并错误地关联到‘读书’。此回应确认了学生因忽视 'book a room' 的实际搭配而产生误解，符合‘将 'book' 的字面意义误用于 'book a room'’这一可能原因。"
+              },
+              "title": "词义误解的验证：'booked' 与‘读书’的混淆",
+              "components": [
+                {
+                  "type": "ComparisonCard",
+                  "title": "book 作为动词的两种用法",
+                  "items": [
+                    {
+                      "label": "book a room（预订房间）",
+                      "detail": "常见搭配，表示提前预定，如酒店房间。"
+                    },
+                    {
+                      "label": "read a book（读书）",
+                      "detail": "表示阅读书籍，'book' 作名词指‘书’。"
+                    }
+                  ]
+                },
+                {
+                  "type": "EvidenceHighlight",
+                  "title": "关键句证据",
+                  "quote": "He booked a room near the station.",
+                  "note": "该句明确显示 'booked' 用于‘预订房间’，而非‘读书’，为学生误解提供了直接语境依据。"
+                }
+              ],
+              "principle": "词义的确定需结合语境和搭配，不能仅凭字面意义推断。",
+              "selfExplanation": "为什么你认为 'booked' 意为‘读’？是否注意到 'a room' 这一搭配暗示了‘预订’的含义？"
+            },
+            "verificationResponse": "我先想到一本书，没有注意 booked 在主语后面，也忽略了 a room。"
+          },
+          "milliseconds": 36755
+        },
+        {
+          "stage": "feedback",
+          "error": "模型两次未返回有效的 JSON 对象，请重试。 / The model returned invalid JSON twice. Try again.",
+          "milliseconds": 19293
+        }
+      ],
+      "error": "模型两次未返回有效的 JSON 对象，请重试。 / The model returned invalid JSON twice. Try again."
+    },
+    {
+      "id": "evidence",
+      "input": {
+        "passage": "Leo arrived early to water the garden. At noon he stayed because it was raining and he had no umbrella. His sister arrived later with a spare umbrella.",
+        "question": "Why did Leo stay at noon?",
+        "options": [
+          "To water the garden",
+          "Because he had no umbrella in the rain",
+          "To wait for lunch"
+        ],
+        "referenceAnswer": "Because he had no umbrella in the rain",
+        "answer": "To water the garden",
+        "reasoning": "第一句提到他给花园浇水。"
+      },
+      "expectedCategory": "evidence",
+      "stages": [
+        {
+          "stage": "diagnosis",
+          "output": {
+            "id": "cd323b34-734b-4570-86f7-0230a8f87ee5",
+            "revision": 0,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "Leo arrived early to water the garden. At noon he stayed because it was raining and he had no umbrella. His sister arrived later with a spare umbrella.",
+              "question": "Why did Leo stay at noon?",
+              "options": [
+                "To water the garden",
+                "Because he had no umbrella in the rain",
+                "To wait for lunch"
+              ],
+              "referenceAnswer": "Because he had no umbrella in the rain",
+              "answer": "To water the garden",
+              "reasoning": "第一句提到他给花园浇水。"
+            },
+            "diagnosis": {
+              "observed_error": "学生选择了'To water the garden'作为答案，但正确答案是'Because he had no umbrella in the rain'，其推理仅基于第一句提到他给花园浇水，忽略了第二句明确说明他留在午时是因为下雨且没有雨伞。",
+              "candidate_error_types": [
+                "logic",
+                "evidence"
+              ],
+              "textual_evidence": [
+                "At noon he stayed because it was raining and he had no umbrella."
+              ],
+              "possible_causes": [
+                "学生未能识别关键句中对原因的直接说明，误将行为动机归因于初始动作（浇水）而非情境原因（无伞）"
+              ],
+              "alternative_explanations": [
+                "学生可能混淆了时间线，认为‘早到浇水’意味着他在中午也持续在园中，从而错误推断其行为动机"
+              ],
+              "uncertainty": "medium",
+              "verification_questions": [
+                "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+              ],
+              "recommended_strategy": "evidence",
+              "next_action": "verify"
+            },
+            "strategy": "logic",
+            "attempts": [],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:40:37.003Z"
+          },
+          "milliseconds": 41002
+        },
+        {
+          "stage": "verification-and-lesson",
+          "output": {
+            "id": "cd323b34-734b-4570-86f7-0230a8f87ee5",
+            "revision": 1,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "Leo arrived early to water the garden. At noon he stayed because it was raining and he had no umbrella. His sister arrived later with a spare umbrella.",
+              "question": "Why did Leo stay at noon?",
+              "options": [
+                "To water the garden",
+                "Because he had no umbrella in the rain",
+                "To wait for lunch"
+              ],
+              "referenceAnswer": "Because he had no umbrella in the rain",
+              "answer": "To water the garden",
+              "reasoning": "第一句提到他给花园浇水。"
+            },
+            "diagnosis": {
+              "observed_error": "学生选择了'To water the garden'作为答案，但正确答案是'Because he had no umbrella in the rain'，其推理仅基于第一句提到他给花园浇水，忽略了第二句明确说明他留在午时是因为下雨且没有雨伞。",
+              "candidate_error_types": [
+                "logic",
+                "evidence"
+              ],
+              "textual_evidence": [
+                "At noon he stayed because it was raining and he had no umbrella."
+              ],
+              "possible_causes": [
+                "学生未能识别关键句中对原因的直接说明，误将行为动机归因于初始动作（浇水）而非情境原因（无伞）"
+              ],
+              "alternative_explanations": [
+                "学生可能混淆了时间线，认为‘早到浇水’意味着他在中午也持续在园中，从而错误推断其行为动机"
+              ],
+              "uncertainty": "medium",
+              "verification_questions": [
+                "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+              ],
+              "recommended_strategy": "evidence",
+              "next_action": "verify"
+            },
+            "strategy": "logic",
+            "attempts": [],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:41:57.651Z",
+            "lesson": {
+              "verification": {
+                "status": "weakened",
+                "quote": "我只圈了 Leo，漏了 at noon 和 stayed，所以找到了第一句。",
+                "note": "学生的回应表明其忽略了关键句 'At noon he stayed because it was raining and he had no umbrella.' 中明确说明停留的原因。尽管其策略是‘圈人物’，但此操作导致遗漏了直接因果关系表达，从而与‘没有伞’这一原因相悖，削弱了‘他因浇水而停留’的逻辑基础，表明其未能识别关键证据。"
+              },
+              "title": "Concrete–Abstraction 教学：为何Leo留在中午？",
+              "components": [
+                {
+                  "type": "EvidenceHighlight",
+                  "title": "关键证据原文",
+                  "quote": "At noon he stayed because it was raining and he had no umbrella.",
+                  "note": "此句直接说明Leo停留的原因是下雨且无伞，是判断正确答案的核心依据。"
+                },
+                {
+                  "type": "LogicGraph",
+                  "title": "行为与原因的关系",
+                  "left": "Leo stayed at noon",
+                  "relation": "because",
+                  "right": "it was raining and he had no umbrella",
+                  "note": "‘because’连接行为与原因，明确显示停留是因外部情境而非初始动作（浇水）。"
+                }
+              ],
+              "principle": "关键行为原因必须由原文中明确的因果关系词（如‘because’）连接，而非由动作的初始行为（如‘to water the garden’）推断。",
+              "selfExplanation": "如果你看到‘because’连接两个句子，那后半句就是原因。为什么Leo留在中午？因为下雨且无伞。你是否在阅读时注意到了这个‘because’结构？"
+            },
+            "verificationResponse": "我只圈了 Leo，漏了 at noon 和 stayed，所以找到了第一句。"
+          },
+          "milliseconds": 80645
+        },
+        {
+          "stage": "transfer",
+          "output": {
+            "id": "cd323b34-734b-4570-86f7-0230a8f87ee5",
+            "revision": 2,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "Leo arrived early to water the garden. At noon he stayed because it was raining and he had no umbrella. His sister arrived later with a spare umbrella.",
+              "question": "Why did Leo stay at noon?",
+              "options": [
+                "To water the garden",
+                "Because he had no umbrella in the rain",
+                "To wait for lunch"
+              ],
+              "referenceAnswer": "Because he had no umbrella in the rain",
+              "answer": "To water the garden",
+              "reasoning": "第一句提到他给花园浇水。"
+            },
+            "diagnosis": {
+              "observed_error": "学生选择了'To water the garden'作为答案，但正确答案是'Because he had no umbrella in the rain'，其推理仅基于第一句提到他给花园浇水，忽略了第二句明确说明他留在午时是因为下雨且没有雨伞。",
+              "candidate_error_types": [
+                "logic",
+                "evidence"
+              ],
+              "textual_evidence": [
+                "At noon he stayed because it was raining and he had no umbrella."
+              ],
+              "possible_causes": [
+                "学生未能识别关键句中对原因的直接说明，误将行为动机归因于初始动作（浇水）而非情境原因（无伞）"
+              ],
+              "alternative_explanations": [
+                "学生可能混淆了时间线，认为‘早到浇水’意味着他在中午也持续在园中，从而错误推断其行为动机"
+              ],
+              "uncertainty": "medium",
+              "verification_questions": [
+                "你会用题干里的哪几个词找原文？请指出一句能支持你选项的话。"
+              ],
+              "recommended_strategy": "evidence",
+              "next_action": "verify"
+            },
+            "strategy": "logic",
+            "attempts": [
+              {
+                "level": 1,
+                "hintsUsed": 0,
+                "exercise": {
+                  "passage": "Lena arrived early to clean the house. At noon she stayed because the power went out and she couldn’t find a flashlight. Her brother arrived later with a spare battery.",
+                  "question": "Why did Lena stay at home at noon?",
+                  "options": [
+                    "Because she wanted to cook dinner.",
+                    "Because the power went out and she couldn’t find a flashlight.",
+                    "Because she was waiting for her brother to arrive.",
+                    "Because she had no phone and couldn’t call anyone."
+                  ],
+                  "objective": "理解因果关系在阅读理解中的关键作用，学会从原文中识别直接原因而非推测。",
+                  "hints": []
+                }
+              }
+            ],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:42:28.233Z",
+            "lesson": {
+              "verification": {
+                "status": "weakened",
+                "quote": "我只圈了 Leo，漏了 at noon 和 stayed，所以找到了第一句。",
+                "note": "学生的回应表明其忽略了关键句 'At noon he stayed because it was raining and he had no umbrella.' 中明确说明停留的原因。尽管其策略是‘圈人物’，但此操作导致遗漏了直接因果关系表达，从而与‘没有伞’这一原因相悖，削弱了‘他因浇水而停留’的逻辑基础，表明其未能识别关键证据。"
+              },
+              "title": "Concrete–Abstraction 教学：为何Leo留在中午？",
+              "components": [
+                {
+                  "type": "EvidenceHighlight",
+                  "title": "关键证据原文",
+                  "quote": "At noon he stayed because it was raining and he had no umbrella.",
+                  "note": "此句直接说明Leo停留的原因是下雨且无伞，是判断正确答案的核心依据。"
+                },
+                {
+                  "type": "LogicGraph",
+                  "title": "行为与原因的关系",
+                  "left": "Leo stayed at noon",
+                  "relation": "because",
+                  "right": "it was raining and he had no umbrella",
+                  "note": "‘because’连接行为与原因，明确显示停留是因外部情境而非初始动作（浇水）。"
+                }
+              ],
+              "principle": "关键行为原因必须由原文中明确的因果关系词（如‘because’）连接，而非由动作的初始行为（如‘to water the garden’）推断。",
+              "selfExplanation": "如果你看到‘because’连接两个句子，那后半句就是原因。为什么Leo留在中午？因为下雨且无伞。你是否在阅读时注意到了这个‘because’结构？"
+            },
+            "verificationResponse": "我只圈了 Leo，漏了 at noon 和 stayed，所以找到了第一句。"
+          },
+          "milliseconds": 30580
+        }
+      ]
+    }
+  ]
+}

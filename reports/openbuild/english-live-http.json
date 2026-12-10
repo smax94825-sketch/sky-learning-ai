@@ -1,0 +1,479 @@
+{
+  "mode": "live",
+  "language": "en",
+  "synthetic": true,
+  "stages": [
+    {
+      "name": "provider",
+      "milliseconds": 121,
+      "status": 200,
+      "output": {
+        "live": true,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M"
+      }
+    },
+    {
+      "name": "diagnosis",
+      "milliseconds": 25057,
+      "status": 200,
+      "input": {
+        "mode": "live",
+        "material": {
+          "passage": "Although Tom was tired, he continued studying.",
+          "question": "What is the relationship between the two ideas?",
+          "options": [
+            "Cause",
+            "Concession",
+            "Sequence"
+          ],
+          "referenceAnswer": "Concession",
+          "answer": "Cause",
+          "reasoning": "Tom kept studying because he was tired."
+        }
+      },
+      "output": {
+        "id": "3dac88a2-df9d-41c0-9912-168617e66d16",
+        "revision": 0,
+        "mode": "live",
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "language": "en",
+        "material": {
+          "passage": "Although Tom was tired, he continued studying.",
+          "question": "What is the relationship between the two ideas?",
+          "options": [
+            "Cause",
+            "Concession",
+            "Sequence"
+          ],
+          "referenceAnswer": "Concession",
+          "answer": "Cause",
+          "reasoning": "Tom kept studying because he was tired."
+        },
+        "diagnosis": {
+          "observed_error": "The student selected 'Cause' instead of 'Concession' for the relationship between the two ideas, interpreting 'Tom was tired' as a reason for continuing to study when the passage shows a contrast between tiredness and continued studying.",
+          "candidate_error_types": [
+            "logic",
+            "undetermined"
+          ],
+          "textual_evidence": [
+            "Although Tom was tired, he continued studying."
+          ],
+          "possible_causes": [
+            "The student misidentified the logical relationship, assuming tiredness caused continued studying when the passage presents it as a contrast"
+          ],
+          "alternative_explanations": [
+            "The student may have misread 'Although' as indicating causation rather than concession, leading to a logical error"
+          ],
+          "uncertainty": "medium",
+          "verification_questions": [
+            "Which words from the question would you use to search the passage? Point to a sentence that supports your choice."
+          ],
+          "recommended_strategy": "logic",
+          "next_action": "verify"
+        },
+        "strategy": "logic",
+        "attempts": [],
+        "nextLevel": 1,
+        "exhausted": false,
+        "updatedAt": "2026-12-08T03:03:54.118Z"
+      }
+    },
+    {
+      "name": "verification and lesson",
+      "milliseconds": 49607,
+      "status": 200,
+      "input": {
+        "revision": 0,
+        "action": "verify",
+        "response": "I read although as because, so I thought being tired was why Tom kept studying."
+      },
+      "output": {
+        "id": "3dac88a2-df9d-41c0-9912-168617e66d16",
+        "revision": 1,
+        "mode": "live",
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "language": "en",
+        "material": {
+          "passage": "Although Tom was tired, he continued studying.",
+          "question": "What is the relationship between the two ideas?",
+          "options": [
+            "Cause",
+            "Concession",
+            "Sequence"
+          ],
+          "referenceAnswer": "Concession",
+          "answer": "Cause",
+          "reasoning": "Tom kept studying because he was tired."
+        },
+        "diagnosis": {
+          "observed_error": "The student selected 'Cause' instead of 'Concession' for the relationship between the two ideas, interpreting 'Tom was tired' as a reason for continuing to study when the passage shows a contrast between tiredness and continued studying.",
+          "candidate_error_types": [
+            "logic",
+            "undetermined"
+          ],
+          "textual_evidence": [
+            "Although Tom was tired, he continued studying."
+          ],
+          "possible_causes": [
+            "The student misidentified the logical relationship, assuming tiredness caused continued studying when the passage presents it as a contrast"
+          ],
+          "alternative_explanations": [
+            "The student may have misread 'Although' as indicating causation rather than concession, leading to a logical error"
+          ],
+          "uncertainty": "medium",
+          "verification_questions": [
+            "Which words from the question would you use to search the passage? Point to a sentence that supports your choice."
+          ],
+          "recommended_strategy": "logic",
+          "next_action": "verify"
+        },
+        "strategy": "logic",
+        "attempts": [],
+        "nextLevel": 1,
+        "exhausted": false,
+        "updatedAt": "2026-12-08T03:04:43.777Z",
+        "lesson": {
+          "verification": {
+            "status": "weakened",
+            "quote": "I read although as because, so I thought being tired was why Tom kept studying.",
+            "note": "The learner's response contradicts the proposed cause of misidentifying 'although' as 'because.' The passage explicitly shows a contrast between tiredness and continued studying, indicating that 'although' signals concession, not causation. The learner's interpretation assumes a"
+          },
+          "title": "Concrete–Abstraction: Identifying Logical Relationships in Text",
+          "components": [
+            {
+              "type": "EvidenceHighlight",
+              "title": "Key Textual Indicator",
+              "quote": "Although Tom was tired, he continued studying.",
+              "note": "The use of 'Although' signals a contrast or concession, not a cause. This shows that being tired does not cause studying to continue, but rather that Tom still studied despite being tired."
+            },
+            {
+              "type": "LogicGraph",
+              "title": "Relationship Between Clauses",
+              "left": "Tom was tired",
+              "relation": "despite / although",
+              "right": "he continued studying",
+              "note": "The connective 'although' indicates a contrast, not a causal link. Therefore, the relationship is a concession, not a cause."
+            }
+          ],
+          "principle": "When 'although' connects two clauses, it shows a contrast or concession, not a cause. The presence of a contrast implies that the second idea persists despite the first, not because of it.",
+          "selfExplanation": "Why did you choose 'Cause' instead of 'Concession'? Can you point to a word or phrase in the passage that shows the two ideas are in contrast rather than connected by cause?"
+        },
+        "verificationResponse": "I read although as because, so I thought being tired was why Tom kept studying."
+      }
+    },
+    {
+      "name": "new transfer item",
+      "milliseconds": 24528,
+      "status": 200,
+      "input": {
+        "revision": 1,
+        "action": "transfer",
+        "reflection": "Read both clauses, then check what the connective adds."
+      },
+      "output": {
+        "id": "3dac88a2-df9d-41c0-9912-168617e66d16",
+        "revision": 2,
+        "mode": "live",
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "language": "en",
+        "material": {
+          "passage": "Although Tom was tired, he continued studying.",
+          "question": "What is the relationship between the two ideas?",
+          "options": [
+            "Cause",
+            "Concession",
+            "Sequence"
+          ],
+          "referenceAnswer": "Concession",
+          "answer": "Cause",
+          "reasoning": "Tom kept studying because he was tired."
+        },
+        "diagnosis": {
+          "observed_error": "The student selected 'Cause' instead of 'Concession' for the relationship between the two ideas, interpreting 'Tom was tired' as a reason for continuing to study when the passage shows a contrast between tiredness and continued studying.",
+          "candidate_error_types": [
+            "logic",
+            "undetermined"
+          ],
+          "textual_evidence": [
+            "Although Tom was tired, he continued studying."
+          ],
+          "possible_causes": [
+            "The student misidentified the logical relationship, assuming tiredness caused continued studying when the passage presents it as a contrast"
+          ],
+          "alternative_explanations": [
+            "The student may have misread 'Although' as indicating causation rather than concession, leading to a logical error"
+          ],
+          "uncertainty": "medium",
+          "verification_questions": [
+            "Which words from the question would you use to search the passage? Point to a sentence that supports your choice."
+          ],
+          "recommended_strategy": "logic",
+          "next_action": "verify"
+        },
+        "strategy": "logic",
+        "attempts": [
+          {
+            "level": 1,
+            "hintsUsed": 0,
+            "exercise": {
+              "passage": "Although Maya was hungry, she stayed home and finished her homework.",
+              "question": "What does the word 'although' show in this sentence?",
+              "options": [
+                "That Maya's hunger caused her to stay home",
+                "That Maya's hunger made her go out to eat",
+                "That Maya stayed home despite being hungry",
+                "That Maya stopped studying because she was hungry"
+              ],
+              "objective": "Understand that 'although' indicates a contrast between two ideas, not a direct cause or effect.",
+              "hints": []
+            }
+          }
+        ],
+        "nextLevel": 1,
+        "exhausted": false,
+        "updatedAt": "2026-12-08T03:05:08.307Z",
+        "lesson": {
+          "verification": {
+            "status": "weakened",
+            "quote": "I read although as because, so I thought being tired was why Tom kept studying.",
+            "note": "The learner's response contradicts the proposed cause of misidentifying 'although' as 'because.' The passage explicitly shows a contrast between tiredness and continued studying, indicating that 'although' signals concession, not causation. The learner's interpretation assumes a"
+          },
+          "title": "Concrete–Abstraction: Identifying Logical Relationships in Text",
+          "components": [
+            {
+              "type": "EvidenceHighlight",
+              "title": "Key Textual Indicator",
+              "quote": "Although Tom was tired, he continued studying.",
+              "note": "The use of 'Although' signals a contrast or concession, not a cause. This shows that being tired does not cause studying to continue, but rather that Tom still studied despite being tired."
+            },
+            {
+              "type": "LogicGraph",
+              "title": "Relationship Between Clauses",
+              "left": "Tom was tired",
+              "relation": "despite / although",
+              "right": "he continued studying",
+              "note": "The connective 'although' indicates a contrast, not a causal link. Therefore, the relationship is a concession, not a cause."
+            }
+          ],
+          "principle": "When 'although' connects two clauses, it shows a contrast or concession, not a cause. The presence of a contrast implies that the second idea persists despite the first, not because of it.",
+          "selfExplanation": "Why did you choose 'Cause' instead of 'Concession'? Can you point to a word or phrase in the passage that shows the two ideas are in contrast rather than connected by cause?"
+        },
+        "verificationResponse": "I read although as because, so I thought being tired was why Tom kept studying.",
+        "reflection": "Read both clauses, then check what the connective adds."
+      }
+    },
+    {
+      "name": "answer and review",
+      "milliseconds": 9877,
+      "status": 200,
+      "input": {
+        "revision": 2,
+        "action": "answer",
+        "choice": 2
+      },
+      "output": {
+        "id": "3dac88a2-df9d-41c0-9912-168617e66d16",
+        "revision": 3,
+        "mode": "live",
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "language": "en",
+        "material": {
+          "passage": "Although Tom was tired, he continued studying.",
+          "question": "What is the relationship between the two ideas?",
+          "options": [
+            "Cause",
+            "Concession",
+            "Sequence"
+          ],
+          "referenceAnswer": "Concession",
+          "answer": "Cause",
+          "reasoning": "Tom kept studying because he was tired."
+        },
+        "diagnosis": {
+          "observed_error": "The student selected 'Cause' instead of 'Concession' for the relationship between the two ideas, interpreting 'Tom was tired' as a reason for continuing to study when the passage shows a contrast between tiredness and continued studying.",
+          "candidate_error_types": [
+            "logic",
+            "undetermined"
+          ],
+          "textual_evidence": [
+            "Although Tom was tired, he continued studying."
+          ],
+          "possible_causes": [
+            "The student misidentified the logical relationship, assuming tiredness caused continued studying when the passage presents it as a contrast"
+          ],
+          "alternative_explanations": [
+            "The student may have misread 'Although' as indicating causation rather than concession, leading to a logical error"
+          ],
+          "uncertainty": "medium",
+          "verification_questions": [
+            "Which words from the question would you use to search the passage? Point to a sentence that supports your choice."
+          ],
+          "recommended_strategy": "logic",
+          "next_action": "verify"
+        },
+        "strategy": "logic",
+        "attempts": [
+          {
+            "level": 1,
+            "hintsUsed": 0,
+            "result": {
+              "choice": 2,
+              "status": "correct",
+              "answerIndex": 2,
+              "quote": "Although Maya was hungry, she stayed home and finished her homework.",
+              "feedback": "The word 'although' shows a contrast, meaning Maya stayed home even though she was hungry. This supports the idea of a concession, not a cause.",
+              "reviewedBy": "The word 'although' indicates a contrast between two ideas: Maya being hungry and still staying home. This shows that her hunger did not cause her to go out or stop studying, but rather that she chose to stay home despite being hungry, which matches'"
+            },
+            "exercise": {
+              "passage": "Although Maya was hungry, she stayed home and finished her homework.",
+              "question": "What does the word 'although' show in this sentence?",
+              "options": [
+                "That Maya's hunger caused her to stay home",
+                "That Maya's hunger made her go out to eat",
+                "That Maya stayed home despite being hungry",
+                "That Maya stopped studying because she was hungry"
+              ],
+              "objective": "Understand that 'although' indicates a contrast between two ideas, not a direct cause or effect.",
+              "hints": []
+            }
+          }
+        ],
+        "nextLevel": 2,
+        "exhausted": false,
+        "updatedAt": "2026-12-08T03:05:18.188Z",
+        "lesson": {
+          "verification": {
+            "status": "weakened",
+            "quote": "I read although as because, so I thought being tired was why Tom kept studying.",
+            "note": "The learner's response contradicts the proposed cause of misidentifying 'although' as 'because.' The passage explicitly shows a contrast between tiredness and continued studying, indicating that 'although' signals concession, not causation. The learner's interpretation assumes a"
+          },
+          "title": "Concrete–Abstraction: Identifying Logical Relationships in Text",
+          "components": [
+            {
+              "type": "EvidenceHighlight",
+              "title": "Key Textual Indicator",
+              "quote": "Although Tom was tired, he continued studying.",
+              "note": "The use of 'Although' signals a contrast or concession, not a cause. This shows that being tired does not cause studying to continue, but rather that Tom still studied despite being tired."
+            },
+            {
+              "type": "LogicGraph",
+              "title": "Relationship Between Clauses",
+              "left": "Tom was tired",
+              "relation": "despite / although",
+              "right": "he continued studying",
+              "note": "The connective 'although' indicates a contrast, not a causal link. Therefore, the relationship is a concession, not a cause."
+            }
+          ],
+          "principle": "When 'although' connects two clauses, it shows a contrast or concession, not a cause. The presence of a contrast implies that the second idea persists despite the first, not because of it.",
+          "selfExplanation": "Why did you choose 'Cause' instead of 'Concession'? Can you point to a word or phrase in the passage that shows the two ideas are in contrast rather than connected by cause?"
+        },
+        "verificationResponse": "I read although as because, so I thought being tired was why Tom kept studying.",
+        "reflection": "Read both clauses, then check what the connective adds."
+      }
+    },
+    {
+      "name": "stored progress",
+      "milliseconds": 11,
+      "status": 200,
+      "output": {
+        "id": "3dac88a2-df9d-41c0-9912-168617e66d16",
+        "revision": 3,
+        "mode": "live",
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "language": "en",
+        "material": {
+          "passage": "Although Tom was tired, he continued studying.",
+          "question": "What is the relationship between the two ideas?",
+          "options": [
+            "Cause",
+            "Concession",
+            "Sequence"
+          ],
+          "referenceAnswer": "Concession",
+          "answer": "Cause",
+          "reasoning": "Tom kept studying because he was tired."
+        },
+        "diagnosis": {
+          "observed_error": "The student selected 'Cause' instead of 'Concession' for the relationship between the two ideas, interpreting 'Tom was tired' as a reason for continuing to study when the passage shows a contrast between tiredness and continued studying.",
+          "candidate_error_types": [
+            "logic",
+            "undetermined"
+          ],
+          "textual_evidence": [
+            "Although Tom was tired, he continued studying."
+          ],
+          "possible_causes": [
+            "The student misidentified the logical relationship, assuming tiredness caused continued studying when the passage presents it as a contrast"
+          ],
+          "alternative_explanations": [
+            "The student may have misread 'Although' as indicating causation rather than concession, leading to a logical error"
+          ],
+          "uncertainty": "medium",
+          "verification_questions": [
+            "Which words from the question would you use to search the passage? Point to a sentence that supports your choice."
+          ],
+          "recommended_strategy": "logic",
+          "next_action": "verify"
+        },
+        "strategy": "logic",
+        "attempts": [
+          {
+            "level": 1,
+            "hintsUsed": 0,
+            "result": {
+              "choice": 2,
+              "status": "correct",
+              "answerIndex": 2,
+              "quote": "Although Maya was hungry, she stayed home and finished her homework.",
+              "feedback": "The word 'although' shows a contrast, meaning Maya stayed home even though she was hungry. This supports the idea of a concession, not a cause.",
+              "reviewedBy": "The word 'although' indicates a contrast between two ideas: Maya being hungry and still staying home. This shows that her hunger did not cause her to go out or stop studying, but rather that she chose to stay home despite being hungry, which matches'"
+            },
+            "exercise": {
+              "passage": "Although Maya was hungry, she stayed home and finished her homework.",
+              "question": "What does the word 'although' show in this sentence?",
+              "options": [
+                "That Maya's hunger caused her to stay home",
+                "That Maya's hunger made her go out to eat",
+                "That Maya stayed home despite being hungry",
+                "That Maya stopped studying because she was hungry"
+              ],
+              "objective": "Understand that 'although' indicates a contrast between two ideas, not a direct cause or effect.",
+              "hints": []
+            }
+          }
+        ],
+        "nextLevel": 2,
+        "exhausted": false,
+        "updatedAt": "2026-12-08T03:05:18.188Z",
+        "lesson": {
+          "verification": {
+            "status": "weakened",
+            "quote": "I read although as because, so I thought being tired was why Tom kept studying.",
+            "note": "The learner's response contradicts the proposed cause of misidentifying 'although' as 'because.' The passage explicitly shows a contrast between tiredness and continued studying, indicating that 'although' signals concession, not causation. The learner's interpretation assumes a"
+          },
+          "title": "Concrete–Abstraction: Identifying Logical Relationships in Text",
+          "components": [
+            {
+              "type": "EvidenceHighlight",
+              "title": "Key Textual Indicator",
+              "quote": "Although Tom was tired, he continued studying.",
+              "note": "The use of 'Although' signals a contrast or concession, not a cause. This shows that being tired does not cause studying to continue, but rather that Tom still studied despite being tired."
+            },
+            {
+              "type": "LogicGraph",
+              "title": "Relationship Between Clauses",
+              "left": "Tom was tired",
+              "relation": "despite / although",
+              "right": "he continued studying",
+              "note": "The connective 'although' indicates a contrast, not a causal link. Therefore, the relationship is a concession, not a cause."
+            }
+          ],
+          "principle": "When 'although' connects two clauses, it shows a contrast or concession, not a cause. The presence of a contrast implies that the second idea persists despite the first, not because of it.",
+          "selfExplanation": "Why did you choose 'Cause' instead of 'Concession'? Can you point to a word or phrase in the passage that shows the two ideas are in contrast rather than connected by cause?"
+        },
+        "verificationResponse": "I read although as because, so I thought being tired was why Tom kept studying.",
+        "reflection": "Read both clauses, then check what the connective adds."
+      }
+    }
+  ]
+}

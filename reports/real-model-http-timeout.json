@@ -1,0 +1,93 @@
+{
+  "mode": "live",
+  "synthetic": true,
+  "stages": [
+    {
+      "name": "provider",
+      "milliseconds": 105,
+      "status": 200,
+      "output": {
+        "live": true,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M"
+      }
+    },
+    {
+      "name": "diagnosis",
+      "milliseconds": 56932,
+      "status": 200,
+      "input": {
+        "mode": "live",
+        "material": {
+          "passage": "Although Tom was tired, he continued studying.",
+          "question": "What is the relationship between the two ideas?",
+          "options": [
+            "Cause",
+            "Concession",
+            "Sequence"
+          ],
+          "referenceAnswer": "Concession",
+          "answer": "Cause",
+          "reasoning": "因为 Tom 很累，所以他继续学习。"
+        }
+      },
+      "output": {
+        "id": "922d31c1-b6e9-4cbf-ba78-e4c36ef0d070",
+        "revision": 0,
+        "mode": "live",
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "material": {
+          "passage": "Although Tom was tired, he continued studying.",
+          "question": "What is the relationship between the two ideas?",
+          "options": [
+            "Cause",
+            "Concession",
+            "Sequence"
+          ],
+          "referenceAnswer": "Concession",
+          "answer": "Cause",
+          "reasoning": "因为 Tom 很累，所以他继续学习。"
+        },
+        "diagnosis": {
+          "observed_error": "学生将‘Although Tom was tired’（尽管汤姆很累）理解为因果关系，认为‘因为很累，所以继续学习’，实际上这是对‘although’引导的让步结构的误解，正确应为‘让步’（concession）而非‘因果’（cause）",
+          "candidate_error_types": [
+            "word_meaning",
+            "logic"
+          ],
+          "textual_evidence": [
+            "Although Tom was tired, he continued studying."
+          ],
+          "possible_causes": [
+            "学生错误地将‘although’理解为因果关系，误以为‘因为累所以学习’，而未意识到‘although’表示让步"
+          ],
+          "alternative_explanations": [
+            "‘Although’引导的是让步关系，即‘尽管累，但仍然学习’，表达的是前提与结果之间的对比而非因果，学生可能未注意到句中‘tired’与‘continued studying’之间的对比结构"
+          ],
+          "uncertainty": "low",
+          "verification_questions": [
+            "这个词在句子里做什么？它前后的哪些词支持你的解释？"
+          ],
+          "recommended_strategy": "evidence",
+          "next_action": "verify"
+        },
+        "strategy": "word_contrast",
+        "attempts": [],
+        "nextLevel": 1,
+        "exhausted": false,
+        "updatedAt": "2026-12-08T02:41:25.412Z"
+      }
+    },
+    {
+      "name": "verification and lesson",
+      "milliseconds": 90069,
+      "status": 504,
+      "input": {
+        "revision": 0,
+        "action": "verify",
+        "response": "我把 although 当成 because，所以误以为 tired 是原因。"
+      },
+      "output": {
+        "error": "API 响应超时，可以重试。 / The API request timed out."
+      }
+    }
+  ]
+}

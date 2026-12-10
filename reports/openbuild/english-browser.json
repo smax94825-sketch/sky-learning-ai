@@ -1,0 +1,14 @@
+{
+  "browser": "158.0.4370.61",
+  "desktop": "1440 × 1040",
+  "mobile": "390 × 844",
+  "checks": [
+    "No Chinese text on tested English screens. Document language is English.",
+    "Demo Mode and unconfigured Live AI are clearly distinguished.",
+    "Request errors and model-unavailable responses are in English.",
+    "Diagnosis, all four lesson components, independent transfer and advancement passed.",
+    "Using a hint keeps the learner at the current level in the mobile test.",
+    "Human annotation persisted through reload; language histories and session access were isolated.",
+    "Chinese diagnosis entrance remained usable."
+  ]
+}

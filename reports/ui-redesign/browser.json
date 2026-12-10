@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "Preset identification, source evidence and offline Live AI configuration guidance",
+    "All four lesson renderers and quiz feedback",
+    "Independent advancement through three levels, no level-three hints and refresh recovery",
+    "History filters, preset exclusion from live trend, and teacher review persistence",
+    "Home recent activity and resume from the last stage",
+    "Language switch and separate saved sessions across locales",
+    "390px mobile end-to-end flow, hints retain the current level, and 320px overflow check",
+    "Legacy home, sample notebook, existing source and learning artifact API"
+  ],
+  "errors": [],
+  "browser": "158.0.4370.61",
+  "desktop": "1440×960",
+  "mobile": [
+    "390×844",
+    "320×740"
+  ]
+}

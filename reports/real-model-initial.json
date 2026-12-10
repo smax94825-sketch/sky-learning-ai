@@ -1,0 +1,134 @@
+{
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "engine": "llama.cpp b8648 CPU",
+  "synthetic": true,
+  "runs": [
+    {
+      "id": "logic",
+      "input": {
+        "passage": "Although Tom was tired, he continued studying.",
+        "question": "What is the relationship between the two ideas?",
+        "options": [
+          "Cause",
+          "Concession",
+          "Sequence"
+        ],
+        "referenceAnswer": "Concession",
+        "answer": "Cause",
+        "reasoning": "因为 Tom 很累，所以他继续学习。"
+      },
+      "expectedCategory": "logic",
+      "stages": [
+        {
+          "stage": "diagnosis",
+          "error": "模型两次未返回有效的 JSON 对象，请重试。 / The model returned invalid JSON twice. Try again.",
+          "milliseconds": 48256
+        }
+      ],
+      "error": "模型两次未返回有效的 JSON 对象，请重试。 / The model returned invalid JSON twice. Try again."
+    },
+    {
+      "id": "word",
+      "input": {
+        "passage": "He booked a room near the station.",
+        "question": "What does booked mean here?",
+        "options": [
+          "Reserved",
+          "Read",
+          "Sold"
+        ],
+        "referenceAnswer": "Reserved",
+        "answer": "Read",
+        "reasoning": "book 是书，所以 booked 与读书有关。"
+      },
+      "expectedCategory": "word_meaning",
+      "stages": [
+        {
+          "stage": "diagnosis",
+          "error": "模型两次未返回有效的 JSON 对象，请重试。 / The model returned invalid JSON twice. Try again.",
+          "milliseconds": 41274
+        }
+      ],
+      "error": "模型两次未返回有效的 JSON 对象，请重试。 / The model returned invalid JSON twice. Try again."
+    },
+    {
+      "id": "evidence",
+      "input": {
+        "passage": "Leo arrived early to water the garden. At noon he stayed because it was raining and he had no umbrella. His sister arrived later with a spare umbrella.",
+        "question": "Why did Leo stay at noon?",
+        "options": [
+          "To water the garden",
+          "Because he had no umbrella in the rain",
+          "To wait for lunch"
+        ],
+        "referenceAnswer": "Because he had no umbrella in the rain",
+        "answer": "To water the garden",
+        "reasoning": "第一句提到他给花园浇水。"
+      },
+      "expectedCategory": "evidence",
+      "stages": [
+        {
+          "stage": "diagnosis",
+          "output": {
+            "id": "1d2867cf-b22d-42f7-89c5-dd8cf008bc09",
+            "revision": 0,
+            "mode": "live",
+            "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+            "material": {
+              "passage": "Leo arrived early to water the garden. At noon he stayed because it was raining and he had no umbrella. His sister arrived later with a spare umbrella.",
+              "question": "Why did Leo stay at noon?",
+              "options": [
+                "To water the garden",
+                "Because he had no umbrella in the rain",
+                "To wait for lunch"
+              ],
+              "referenceAnswer": "Because he had no umbrella in the rain",
+              "answer": "To water the garden",
+              "reasoning": "第一句提到他给花园浇水。"
+            },
+            "diagnosis": {
+              "observed_error": "学生选择‘To water the garden’作为答案，尽管参考答案是‘Because he had no umbrella in the rain’，其理由仅引用第一句‘Leo arrived early to water the garden’，忽略了关键信息‘it was raining and he had no umbrella’。",
+              "candidate_error_types": [
+                "word_meaning",
+                "logic",
+                "evidence"
+              ],
+              "textual_evidence": [
+                "Leo arrived early to water the garden.",
+                "At noon he stayed because it was raining and he had no umbrella.",
+                "His sister arrived later with a spare umbrella."
+              ],
+              "possible_causes": [
+                "学生仅关注第一句中的‘water the garden’，误以为这是他留在午时的原因，未能识别‘raining and no umbrella’是直接原因。",
+                "学生对‘why’问题的理解停留在行为动机表面，缺乏对因果逻辑的分析。",
+                "学生未能结合上下文中的‘because’引导的因果结构进行推理。"
+              ],
+              "alternative_explanations": [
+                "可能学生误以为‘arrived early to water the garden’意味着他一直在园中，因此默认他停留是为浇水，忽略了‘because it was raining’的明确因果说明。",
+                "可能学生将‘arrived early’与‘stayed at noon’等同，错误地认为这是同一行为，忽略了时间与条件的变化。"
+              ],
+              "uncertainty": "medium",
+              "verification_questions": [
+                "为什么文中说‘he stayed because it was raining and he had no umbrella’，而不是说他因为浇水而留下？"
+              ],
+              "recommended_strategy": "evidence",
+              "next_action": "verify"
+            },
+            "strategy": "word_contrast",
+            "attempts": [],
+            "nextLevel": 1,
+            "exhausted": false,
+            "updatedAt": "2026-12-07T17:31:33.381Z"
+          },
+          "milliseconds": 24717
+        },
+        {
+          "stage": "verification-and-lesson",
+          "error": "API 响应超时，可以重试。 / The API request timed out.",
+          "milliseconds": 90025
+        }
+      ],
+      "error": "API 响应超时，可以重试。 / The API request timed out."
+    }
+  ]
+}
