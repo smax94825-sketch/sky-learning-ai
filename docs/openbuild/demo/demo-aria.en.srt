@@ -1,0 +1,58 @@
+1
+00:00:00,219 --> 00:00:03,379
+A wrong answer is the start of the lesson.
+
+2
+00:00:05,200 --> 00:00:08,571
+Sky Learning AI asks how the learner reached it.
+
+3
+00:00:10,209 --> 00:00:17,008
+Here, a reader treats ‘although’ as a sign of cause. The app
+takes the passage, the answer, and their reasoning.
+
+4
+00:00:19,194 --> 00:00:24,783
+Qwen proposes a reason for that answer. The app checks the
+quoted words against the passage.
+
+5
+00:00:27,220 --> 00:00:31,754
+The learner replies to a follow-up and explains how they read
+the connective.
+
+6
+00:00:34,221 --> 00:00:39,862
+The model marks the hypothesis as weakened. The learner’s
+reply actually supports it.
+
+7
+00:00:40,221 --> 00:00:43,802
+The diagram maps how the two clauses contrast.
+
+8
+00:00:44,220 --> 00:00:50,439
+The model generates a new passage and question that ask the
+learner to apply the same reading method.
+
+9
+00:00:53,226 --> 00:00:56,556
+The learner tries the new question independently.
+
+10
+00:00:58,220 --> 00:01:04,131
+A second model request reviews the item. The app records the
+learner’s answer and its feedback.
+
+11
+00:01:06,204 --> 00:01:10,787
+Learning Records keeps the original response and the
+completed practice together.
+
+12
+00:01:12,222 --> 00:01:14,640
+A reviewer can add a correction.
+
+13
+00:01:16,213 --> 00:01:19,612
+Read the evidence. Try the method again.

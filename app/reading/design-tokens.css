@@ -1,0 +1,32 @@
+.sl-app, .sl-cover {
+  --sl-navy: #142d55;
+  --sl-blue: #377be6;
+  --sl-blue-ink: #2059aa;
+  --sl-bg: #f6f8fc;
+  --sl-paper: #ffffff;
+  --sl-ink: #172a48;
+  --sl-muted: #546580;
+  --sl-border: #dbe4f0;
+  --sl-soft: #f0f5fd;
+  --sl-accent-soft: #e8f1ff;
+  --sl-line-blue: #bed3f0;
+  --sl-positive: #176649;
+  --sl-positive-bg: #eaf7ef;
+  --sl-caution: #805114;
+  --sl-caution-bg: #fff5e3;
+  --sl-danger: #943a34;
+  --sl-danger-bg: #fff2ef;
+  --sl-highlight: #f9e7a8;
+  --sl-1: 8px;
+  --sl-2: 16px;
+  --sl-3: 24px;
+  --sl-4: 32px;
+  --sl-5: 40px;
+  --sl-6: 48px;
+  --sl-8: 64px;
+  --sl-10: 80px;
+  --sl-radius: 12px;
+  --sl-shadow: 0 1px 2px rgb(20 45 85 / 4%), 0 4px 16px rgb(20 45 85 / 3%);
+  --sl-body-font: Inter, "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --sl-reading-font: Georgia, "Source Serif 4", "Noto Serif SC", Songti SC, SimSun, serif;
+}
