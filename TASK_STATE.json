@@ -1,0 +1,117 @@
+{
+  "current_phase": "Phase 6 — 本地原型交付",
+  "completed_tasks": [
+    "基线 cddd758",
+    "阅读专用模型协议和可视化教学",
+    "验证追问、迁移三层及复核",
+    "同账户学习记录和人工纠正",
+    "30 条合成案例"
+  ],
+  "in_progress_tasks": [],
+  "pending_tasks": [
+    "原始 Interactive Visual Teacher V2.0 源码核对",
+    "比赛归属与公开授权",
+    "同模型普通问答基线、教师双评与课堂验证"
+  ],
+  "blockers": [
+    "未找到原始 V2.0 仓库与活动起止记录",
+    "公开仓库与公开 Demo 待授权"
+  ],
+  "test_results": {
+    "automated": "18/18",
+    "typecheck": "通过",
+    "production_build": "通过",
+    "browser": "桌面与 390 像素移动端通过",
+    "real_http": "1/1",
+    "grading": "correct",
+    "diagnosis": "30/30",
+    "top1": "10/30"
+  },
+  "known_issues": [
+    "本机 CPU 推理有等待时间",
+    "模型会混淆类别和生成语义相近的干扰项",
+    "教师记录当前仅当前账户，暂无班级管理"
+  ],
+  "next_action": "依据实测误判细分提示词，组织教师复核并确认比赛来源与公开发布授权",
+  "last_updated": "2026-12-08",
+  "evidence_paths": [
+    "reports/repository_audit.md",
+    "reports/evaluation.md",
+    "reports/browser-e2e.json",
+    "reports/diagnosis-evaluation.json",
+    "reports/real-model-http.json",
+    "docs/openbuild/Requirements-Audit.md",
+    "docs/openbuild/English-Acceptance.md",
+    "reports/openbuild/english-live-http.json",
+    "reports/openbuild/english-browser.json",
+    "docs/reading-ui.md",
+    "docs/reading-ui-validation.md",
+    "reports/ui-redesign/browser.json",
+    "reports/ui-redesign/live.json",
+    "reports/ui-redesign/cover.json"
+  ],
+  "openbuild_english": {
+    "date": "2026-12-08",
+    "submission_deadline": "2026-12-10T23:45:00-05:00",
+    "official_rules": "https://ai-openbuild.devpost.com/rules",
+    "entry": "/en",
+    "review_records": "/en/records",
+    "live_english_http": "1/1, generated transfer answer graded correct and read back",
+    "english_ui": "desktop and 390px mobile passed",
+    "pending": [
+      "Entrant eligibility and team details",
+      "Publication authorization and final submission"
+    ]
+  },
+  "reading_ui": {
+    "baseline": "fd504fc",
+    "pages": [
+      "home",
+      "diagnosis",
+      "lesson",
+      "transfer",
+      "records"
+    ],
+    "entries": [
+      "/reading",
+      "/en"
+    ],
+    "workspace_home": [
+      "/reading/home",
+      "/en/home"
+    ],
+    "cover_assets": {
+      "en": "P1",
+      "zh": "P2",
+      "mobile": "user-supplied portrait reference"
+    },
+    "cover_mobile_viewports": [
+      "320 × 740",
+      "390 × 844",
+      "430 × 932"
+    ],
+    "states": [
+      "demo source is labelled",
+      "live source is labelled",
+      "current stages persist across refresh"
+    ],
+    "desktop": "1440 × 960 Edge",
+    "mobile": [
+      "390 × 844 complete demo",
+      "320 × 740 mode and overflow"
+    ],
+    "live_browser": "Qwen3-4B-Instruct-2507 with a synthetic English answer, completed through scoring and SQLite readback",
+    "trend_scope": "independently graded live transfer answers"
+  },
+  "openbuild_submission_prep": {
+    "demo_only": "Bilingual browser and preset HTTP flow through SQLite passed; Live AI returned 503.",
+    "automated": "18/18",
+    "typecheck": "passed",
+    "production_build": "passed",
+    "publication_pending": [
+      "Review the tracked deployment invite example and repository history",
+      "Confirm the provenance of local Live AI records",
+      "Authorize publication"
+    ]
+  }
+}
